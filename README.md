@@ -6,7 +6,7 @@ A simple calculator application built with HTML, CSS, and JavaScript.
 
 ## Sample App
 
-![Calculator Screenshot](https://raw.githubusercontent.com/Devadetharu/Calculator/main/sample.png)
+[Calculator](http://127.0.0.1:5500/)
 
 ## Tech Stack
 
